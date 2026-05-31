@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/SSMS_2026/SSMS.API/obj/Debug/net9.0
+/SSMS_2026/SSMS.API/obj
+/SSMS_2026/.vs
+/.vs
